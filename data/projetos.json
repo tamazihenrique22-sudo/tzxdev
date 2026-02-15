@@ -1,0 +1,103 @@
+{
+  "projetos": [
+    {
+      "id": 1,
+      "title": "Sistema de Encomendas",
+      "description": "Loja com Pix, Mercado Pago e sistema de pedidos.",
+      "longDescription": "Bot com produtos, estoque, pagamentos automáticos, confirmação por botão, logs de entrega e reembolso.",
+      "technologies": [
+        "JavaScript",
+        "Discord.js",
+        "wio.db",
+        "EfiPay",
+        "Mercado Pago"
+      ],
+      "icon": "ShoppingCart",
+      "color": "text-green-500",
+      "status": "Concluído",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Tickets Avançado",
+      "description": "Sistema de suporte com calls e transcript.",
+      "longDescription": "Cria tickets com botões, categorias, painel staff, call por ticket, transcript e controle por cargo.",
+      "technologies": [
+        "JavaScript",
+        "Discord.js",
+        "wio.db",
+        "discord-html-transcripts"
+      ],
+      "icon": "Ticket",
+      "color": "text-orange-400",
+      "status": "Concluído",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Filtro IA",
+      "description": "Detecta mensagens ofensivas e pune.",
+      "longDescription": "Filtro por IA com níveis, apaga mensagens e aplica punições. Integra com `/ticketia` e usa API Groq.",
+      "technologies": ["JavaScript", "Discord.js", "Groq API", "wio.db"],
+      "icon": "AlertOctagon",
+      "color": "text-red-500",
+      "status": "Concluído",
+      "featured": false
+    },
+    {
+      "id": 4,
+      "title": "Pix Anti-Fraude",
+      "description": "Gera Pix, detecta pagamento e bloqueia fraudes.",
+      "longDescription": "Bot que cobra com EfiPay, aplica cargos, reembolsa via botão e bloqueia bancos suspeitos.",
+      "technologies": ["JavaScript", "Discord.js", "EfiPay", "wio.db"],
+      "icon": "DollarSign",
+      "color": "text-blue-500",
+      "status": "Concluído",
+      "featured": true
+    },
+    {
+      "id": 5,
+      "title": "Bate-Ponto Call",
+      "description": "Conta tempo em call e envia logs.",
+      "longDescription": "Detecta entrada/saída em call e registra tempo total, mesmo mutado. Loga tudo num canal.",
+      "technologies": ["JavaScript", "Discord.js", "wio.db"],
+      "icon": "Clock",
+      "color": "text-indigo-500",
+      "status": "Concluído",
+      "featured": false
+    },
+    {
+      "id": 6,
+      "title": "Night Market Valorant",
+      "description": "Detecta evento e envia alertas.",
+      "longDescription": "Detecta quando começa o Night Market e avisa. Salva datas e histórico sem acessar conta.",
+      "technologies": ["JavaScript", "Discord.js", "JSON"],
+      "icon": "Calendar",
+      "color": "text-purple-500",
+      "status": "Concluído",
+      "featured": false
+    },
+    {
+      "id": 7,
+      "title": "Monitor de Status",
+      "description": "Monitora status do Discord.",
+      "longDescription": "Pega status do Discord e atualiza uma mensagem com ping e estado atual.",
+      "technologies": ["JavaScript", "Discord.js", "Axios"],
+      "icon": "Activity",
+      "color": "text-teal-500",
+      "status": "Concluído",
+      "featured": false
+    },
+    {
+      "id": 8,
+      "title": "Backup Automático",
+      "description": "Faz backup no horário definido.",
+      "longDescription": "Executa backups automáticos conforme horário salvo por servidor. Envia logs após cada execução.",
+      "technologies": ["JavaScript", "Discord.js", "node-cron", "wio.db"],
+      "icon": "Database",
+      "color": "text-yellow-500",
+      "status": "Concluído",
+      "featured": false
+    }
+  ]
+}
